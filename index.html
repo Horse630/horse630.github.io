@@ -3,37 +3,125 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>horse630 - HKBU 工具合集</title>
-  <style>
-    body { font-family: system-ui, -apple-system, sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; line-height: 1.6; }
-    h1 { color: #1a1a1a; }
-    a { color: #0066cc; }
-    footer { margin-top: 60px; padding-top: 20px; border-top: 1px solid #eee; font-size: 0.9em; color: #666; }
-  </style>
+  <title>horse630 — 作品</title>
+  <meta name="description" content="horse630 的作品頁：HKBU 時間表、ShareKit 借用平台，以及遠程醫療應用。">
+  <meta property="og:title" content="horse630 — 作品">
+  <meta property="og:description" content="香港浸會大學學生的工具與課堂專案。時間表和 ShareKit 可以直接打開。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://horse630.github.io/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <h1>HKBU 相關工具</h1>
-  <p>歡迎來到我的個人網站。這裡收集了我為香港浸會大學（HKBU）同學製作的實用工具，全部免費使用。</p>
+  <header class="top">
+    <a class="brand" href="/">horse630</a>
+    <nav class="nav" aria-label="頁面">
+      <a href="#work">作品</a>
+      <a href="#about">關於</a>
+      <a href="https://github.com/Horse630" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </nav>
+  </header>
 
-  <h2>工具列表</h2>
-  <ul>
-    <li>
-      <strong><a href="/HKBU_timetable/">HKBU Timetable</a></strong>
-      <p>2026-27 學年第二學期課程時間表工具。可搜尋本科課程、檢查時間衝突，並一鍵下載 PNG 圖片。支援中英文介面。</p>
-    </li>
-  </ul>
+  <section class="hero">
+    <p class="kicker">香港浸會大學</p>
+    <h1>給同學用的工具，和課堂裡做出來的應用。</h1>
+    <p class="lead">時間表和 ShareKit 現在就能打開。遠程醫療是完整程式，要在自己的電腦執行，這裡有程式庫連結。</p>
+  </section>
 
-  <h2>關於這個網站</h2>
-  <p>本站由浸大學生個人維護，目的是方便同學查閱課程時間表與相關資訊。所有工具均為開源項目，歡迎大家使用與分享。</p>
-  <p>如果有任何建議或發現問題，歡迎透過 GitHub 提出。</p>
+  <main class="wrap">
+    <div class="section-label" id="work">
+      <h2>作品</h2>
+      <span>3 件</span>
+    </div>
 
-  <h2>使用說明</h2>
-  <p>目前主要工具為課程時間表查詢系統。點擊上方連結即可直接使用，無需登入。建議使用電腦或平板以獲得最佳體驗。</p>
+    <div class="projects">
+      <article class="project">
+        <div class="spine timetable">
+          <span class="num">01</span>
+          <span class="kind">可使用</span>
+        </div>
+        <div class="project-body">
+          <ul class="tags">
+            <li>工具</li>
+            <li>免登入</li>
+            <li>中文 / English</li>
+          </ul>
+          <h3>HKBU Timetable</h3>
+          <p>2026–27 學年第二學期的本科時間表。可以搜尋課程、檢查時間衝突，再把整張表存成 PNG。</p>
+          <div class="actions">
+            <a class="btn" href="/HKBU_timetable/">打開時間表</a>
+            <a class="btn quiet" href="https://github.com/Horse630/HKBU_timetable" target="_blank" rel="noopener noreferrer">原始碼</a>
+          </div>
+        </div>
+      </article>
 
-  <footer>
+      <article class="project">
+        <div class="spine share">
+          <span class="num">02</span>
+          <span class="kind">可試用</span>
+        </div>
+        <div class="project-body">
+          <ul class="tags">
+            <li>ISEM 3027</li>
+            <li>Flutter</li>
+            <li>中文 / English</li>
+          </ul>
+          <h3>ShareKit</h3>
+          <p>給浸大的點對點借用平台。可以探索和上架物品、預約、聊天，並用 QR code 做當面交接。手機和電腦是同一套介面。</p>
+          <div class="actions">
+            <a class="btn" href="/ISEM_3027_Sharekit/">打開 ShareKit</a>
+            <a class="btn quiet" href="https://github.com/Horse630/ISEM_3027_Sharekit" target="_blank" rel="noopener noreferrer">原始碼</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="spine care">
+          <span class="num">03</span>
+          <span class="kind">本機執行</span>
+        </div>
+        <div class="project-body">
+          <ul class="tags">
+            <li>COMP4878–9</li>
+            <li>Flutter</li>
+            <li>Node · MongoDB</li>
+          </ul>
+          <h3>遠程醫療平台</h3>
+          <p>跨平台的遠程看診應用。涵蓋預約、醫病訊息、公開討論、病假紙，以及當日會面。介面有英文、繁體中文和簡體中文，也可以切到簡易模式。這個專案沒有公開試用版。</p>
+          <div class="actions">
+            <a class="btn" href="https://github.com/Horse630/Digital-Platform-for-Telemedicine" target="_blank" rel="noopener noreferrer">查看程式</a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="section-label" id="about">
+      <h2>關於</h2>
+    </div>
+
+    <section class="about">
+      <div>
+        <h3>這個網站</h3>
+        <p>我是香港浸會大學的學生。這裡放我做給同學的工具，以及課堂專案的入口。有問題可以到對應的 GitHub 倉庫提出。</p>
+      </div>
+      <div>
+        <h3>怎麼用</h3>
+        <ol class="steps">
+          <li><strong>時間表。</strong>打開就能搜尋，不用登入。</li>
+          <li><strong>ShareKit。</strong>到那個網站註冊後，就可以借用或上架。</li>
+          <li><strong>遠程醫療。</strong>依程式庫裡的 README，在自己的電腦啟動。</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
     <p>
-      <a href="/privacy.html">私隱政策</a> · 
-      <a href="https://github.com/horse630">GitHub</a>
+      <a href="/privacy.html">私隱政策</a>
+      ·
+      <a href="https://github.com/Horse630" target="_blank" rel="noopener noreferrer">GitHub</a>
     </p>
     <p>© 2026 horse630. 本站僅供學習與個人使用。</p>
   </footer>
